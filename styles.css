@@ -1,0 +1,380 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #ecfdf5 0%, #99f6e4 100%);
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: #059669;
+    color: white;
+    padding: 48px 20px;
+}
+
+.header-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.header-subtitle {
+    font-size: 18px;
+    color: #d1fae5;
+    margin-bottom: 8px;
+}
+
+.header-note {
+    font-size: 14px;
+    color: #a7f3d0;
+}
+
+/* Main Content */
+.main-content {
+    padding: 48px 0;
+}
+
+/* Question Block */
+.question-block {
+    margin-bottom: 32px;
+}
+
+/* Category Header */
+.category-header {
+    background-color: #1e293b;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.category-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Question Card */
+.question-card {
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.question-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.question-title {
+    font-size: 18px;
+    font-weight: 500;
+    flex: 1;
+    margin-bottom: 12px;
+}
+
+.info-button {
+    background: none;
+    border: none;
+    color: #059669;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.info-button:hover {
+    color: #047857;
+}
+
+.question-description {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+/* Options Container */
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Option Button */
+.option-button {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    background-color: white;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+}
+
+.option-button:hover {
+    border-color: #6ee7b7;
+    background-color: rgba(236, 253, 245, 0.5);
+}
+
+.option-button.selected {
+    border-color: #059669;
+    background-color: #ecfdf5;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.option-icon {
+    font-size: 20px;
+    font-weight: bold;
+    color: #059669;
+}
+
+.option-label {
+    font-weight: 500;
+}
+
+/* Submit Container */
+.submit-container {
+    text-align: center;
+    padding-top: 32px;
+}
+
+.submit-button {
+    background-color: #059669;
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #047857;
+}
+
+/* Results Section */
+.results-section {
+    padding: 48px 0;
+}
+
+.recommendation-card {
+    background-color: white;
+    padding: 32px;
+    border-radius: 8px;
+    border: 2px solid #059669;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 24px;
+}
+
+.recommended-badge {
+    background-color: #059669;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.plan-name {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.plan-price {
+    font-size: 24px;
+    color: #059669;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.plan-annual {
+    color: #6b7280;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.features-section {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 24px;
+}
+
+.features-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.features-list {
+    list-style: none;
+}
+
+.features-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: #4b5563;
+}
+
+.features-list li::before {
+    content: "✓";
+    color: #059669;
+    font-weight: bold;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Other Plan Card */
+.other-plan-card {
+    background-color: #f9fafb;
+    padding: 24px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    margin-bottom: 32px;
+}
+
+.other-plan-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.other-plan-info {
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+.other-plan-reason {
+    font-size: 14px;
+    color: #4b5563;
+}
+
+/* Actions Container */
+.actions-container {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.action-button {
+    padding: 16px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.2s;
+    border: none;
+}
+
+.action-button.primary {
+    background-color: #059669;
+    color: white;
+}
+
+.action-button.primary:hover {
+    background-color: #047857;
+}
+
+.action-button.secondary {
+    background-color: white;
+    color: #059669;
+    border: 2px solid #059669;
+}
+
+.action-button.secondary:hover {
+    background-color: #ecfdf5;
+}
+
+/* Footer */
+.footer {
+    background-color: #1e293b;
+    color: white;
+    padding: 24px;
+    text-align: center;
+    margin-top: 48px;
+}
+
+.footer-text {
+    font-size: 14px;
+}
+
+/* Tooltip */
+.tooltip {
+    position: absolute;
+    background-color: #1e293b;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    max-width: 300px;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 28px;
+    }
+    
+    .header-subtitle {
+        font-size: 16px;
+    }
+    
+    .question-title {
+        font-size: 16px;
+    }
+    
+    .plan-name {
+        font-size: 24px;
+    }
+    
+    .plan-price {
+        font-size: 20px;
+    }
+    
+    .actions-container {
+        flex-direction: column;
+    }
+    
+    .action-button {
+        width: 100%;
+    }
+}
+

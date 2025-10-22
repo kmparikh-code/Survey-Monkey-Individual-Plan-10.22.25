@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurveyMonkey Individual Plan Selector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header-title">SurveyMonkey Plan Selector</h1>
+            <p class="header-subtitle">Answer these questions to determine which individual plan is right.</p>
+            <p class="header-note">Comparing Advantage Annual vs Premier Annual (both include full HubSpot integration)</p>
+        </div>
+    </header>
+
+    <main class="main-content" id="mainContent">
+        <!-- Questions Section -->
+        <div class="questions-section" id="questionsSection">
+            <div class="container">
+                <!-- Question 1 -->
+                <div class="question-block">
+                    <div class="category-header">
+                        <h2 class="category-title">Professional Image & Branding</h2>
+                    </div>
+                    <div class="question-card">
+                        <h3 class="question-title">1. Do you need complete white labeling (zero SurveyMonkey branding)?</h3>
+                        <p class="question-description">White labeling means zero SurveyMonkey branding anywhere - your surveys look 100% like they came from your firm. Without white labeling, surveys can still be customized and the footer can be removed, but may have subtle SurveyMonkey elements.</p>
+                        <div class="options-container">
+                            <button class="option-button" data-question="1" data-value="critical">
+                                <span class="option-icon">✓</span>
+                                <span class="option-label">Critical - I need this</span>
+                            </button>
+                            <button class="option-button" data-question="1" data-value="nice">
+                                <span class="option-icon">○</span>
+                                <span class="option-label">Nice to have, but not essential</span>
+                            </button>
+                            <button class="option-button" data-question="1" data-value="not">
+                                <span class="option-icon">✗</span>
+                                <span class="option-label">Not important</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-block">
+                    <div class="category-header">
+                        <h2 class="category-title">Survey Complexity & Logic</h2>
+                    </div>
+                    <div class="question-card">
+                        <div class="question-header">
+                            <h3 class="question-title">2. Do you need automatic redirect based on survey answers?</h3>
+                            <button class="info-button" data-tooltip="Example: After a risk tolerance survey, automatically send high-risk clients to your 'Aggressive Growth Portfolio' page, moderate-risk to 'Balanced Planning', and low-risk to 'Conservative Wealth Preservation'.">ℹ</button>
+                        </div>
+                        <p class="question-description">This automates lead qualification and improves conversion rates - high-value prospects automatically go to your premium services page with wealth management offerings, while smaller prospects see standard financial planning information, ensuring each lead gets the most relevant next step.</p>
+                        <div class="options-container">
+                            <button class="option-button" data-question="2" data-value="critical">
+                                <span class="option-icon">✓</span>
+                                <span class="option-label">Critical - I need this</span>
+                            </button>
+                            <button class="option-button" data-question="2" data-value="nice">
+                                <span class="option-icon">○</span>
+                                <span class="option-label">Nice to have, but not essential</span>
+                            </button>
+                            <button class="option-button" data-question="2" data-value="not">
+                                <span class="option-icon">✗</span>
+                                <span class="option-label">Not important</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-block">
+                    <div class="category-header">
+                        <h2 class="category-title">Support & Service</h2>
+                    </div>
+                    <div class="question-card">
+                        <h3 class="question-title">3. Do you need priority phone support for urgent issues?</h3>
+                        <p class="question-description">Premier includes priority phone support for immediate help with urgent issues. Advantage has 24/7 email support which may take hours or days for responses.</p>
+                        <div class="options-container">
+                            <button class="option-button" data-question="3" data-value="critical">
+                                <span class="option-icon">✓</span>
+                                <span class="option-label">Critical - I need this</span>
+                            </button>
+                            <button class="option-button" data-question="3" data-value="nice">
+                                <span class="option-icon">○</span>
+                                <span class="option-label">Nice to have, but not essential</span>
+                            </button>
+                            <button class="option-button" data-question="3" data-value="not">
+                                <span class="option-icon">✗</span>
+                                <span class="option-label">Not important</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question-block">
+                    <div class="category-header">
+                        <h2 class="category-title">Volume & Scalability</h2>
+                    </div>
+                    <div class="question-card">
+                        <h3 class="question-title">4. Will you collect more than 15,000 survey responses per year?</h3>
+                        <p class="question-description">Responses = number of people who complete your surveys. Example: If you send 1 survey to 20,000 clients and 16,000 respond, that's 16,000 responses. Advantage allows 15,000 responses/year. Premier allows 40,000 responses/year.</p>
+                        <div class="options-container">
+                            <button class="option-button" data-question="4" data-value="no">
+                                <span class="option-label">No - I'll stay under 15,000 responses/year</span>
+                            </button>
+                            <button class="option-button" data-question="4" data-value="yes">
+                                <span class="option-label">Yes - I'll need more than 15,000 responses/year</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="submit-container" id="submitContainer" style="display: none;">
+                    <button class="submit-button" id="submitButton">See Recommendation</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <div class="container">
+                <div class="recommendation-card">
+                    <div class="recommended-badge">RECOMMENDED PLAN</div>
+                    <h2 class="plan-name" id="planName"></h2>
+                    <p class="plan-price" id="planPrice"></p>
+                    <p class="plan-annual" id="planAnnual"></p>
+                    
+                    <div class="features-section">
+                        <h3 class="features-title">Key features you'll get:</h3>
+                        <ul class="features-list" id="featuresList"></ul>
+                    </div>
+                </div>
+
+                <div class="other-plan-card">
+                    <h3 class="other-plan-title" id="otherPlanTitle"></h3>
+                    <p class="other-plan-info" id="otherPlanInfo"></p>
+                    <p class="other-plan-reason" id="otherPlanReason"></p>
+                </div>
+
+                <div class="actions-container">
+                    <button class="action-button secondary" id="startOverButton">Start Over</button>
+                    <a href="https://www.surveymonkey.com/pricing/individual/details/" target="_blank" rel="noopener noreferrer" class="action-button primary">View SurveyMonkey Pricing</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Made with Manus</p>
+        </div>
+    </footer>
+
+    <!-- Tooltip -->
+    <div class="tooltip" id="tooltip" style="display: none;"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
